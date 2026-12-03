@@ -1,0 +1,15 @@
+{
+  "pass_audit": true,
+  "c_primitive_tests": {
+    "add": 10000,
+    "sub": 10000,
+    "mul": 10000,
+    "div": 10000
+  },
+  "valid_infinite_enclosures": 7117,
+  "rational_conversion_tests": 7319,
+  "mpfr_192_vs_768_endpoint_checks": 3000,
+  "mpfr_version": "4.2.2",
+  "elapsed_seconds": 1.3562300205230713,
+  "scope": "Independent primitive/environment audit; not the full spectral certificate"
+}

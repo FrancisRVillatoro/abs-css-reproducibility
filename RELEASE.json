@@ -1,18 +1,35 @@
 {
-  "version": "1.0.0",
-  "release_tag": "v1.0.0",
-  "date_released": "2026-10-10",
-  "status": "PREPARED_NOT_PUBLISHED",
-  "title": "Absolute CSS zero geometry and dynamical realizations: reproducibility code and data",
+  "version": "1.1.0",
+  "release_tag": "v1.1.0",
+  "date_released": "2026-12-03",
+  "status": "SOURCE_SNAPSHOT_FOR_RELEASE",
+  "title": "Absolute CSS compactons: reproducibility code, data and uniform imaginary-axis certificate",
   "creators": [
     "Francisco R. Villatoro"
   ],
   "type": "Software and numerical research data",
-  "license": "MIT (proposed; authors must verify redistribution rights before publishing)",
+  "license": "MIT",
   "doi": null,
-  "basis": "absCSS_reproducibility_r1.zip",
-  "basis_sha256": "10732f5eea8eefa0184df07ac2e4bd784aaf5323406bcee411e52f8838f3f3e3",
-  "excluded_content": "No paper or supplement PDF, LaTeX, figures PDFs/PNGs, cover letters, editorial material or manuscript sources.",
-  "spectral_evidence": "Recomputed directed binary64 / MPFR finite certificates; original flawed high-frequency upper bounds are not reused.",
-  "new_b5_runs": "Executed in a Linux container, not on Picasso."
+  "doi_status": "Assigned externally by Zenodo when this GitHub release is archived; no DOI is assigned in this source snapshot.",
+  "baseline_main_commit": "cc893d824b9402253a05042a4c15bbc25f2bf9a1",
+  "original_certificate": {
+    "release_tag": "v1.0.0",
+    "commit": "532047a9ff213397c0cb71f9bd0735dd328b7e68",
+    "doi": "10.5281/zenodo.23279032"
+  },
+  "verification_supplement": {
+    "path": "verification/dcds_uniform_v1_1_0",
+    "source_archive": "CSS_DCDS_Certificado_20261128.zip",
+    "source_archive_sha256": "f48e7e32d236dfb9fcf6cdbe10e499ddde92ea023ee4c98bf35c3c2951d3c8e0",
+    "files": 412,
+    "central_evidence_files": 377
+  },
+  "excluded_content": "Manuscript PDFs, LaTeX/bibliography sources, rendered figures, cover letters and editorial correspondence.",
+  "packaging_scope": "Preserves the original producer and central certificate bytes; adds recorded clean-rerun evidence, independent auditors and instructions. No new production computation.",
+  "historical_pde_data": "Earlier B1-B7 and B5 simulation data and provenance are retained unchanged.",
+  "figure_script": {
+    "path": "repro/code/dcds_uniform_figure1.py",
+    "outputs": "figure1_F1.pdf and figure1_G.pdf in outputs/dcds_figure1, not part of the deposit",
+    "scope": "Binary64 point evaluations of the Frobenius series, compared with 40-digit sums, with the recorded 75-digit regression values and, at zero frequency, with the closed form of G(p, 0). Illustrative; not part of the interval certificate."
+  }
 }

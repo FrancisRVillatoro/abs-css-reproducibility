@@ -1,0 +1,17 @@
+{
+  "phase2_complete": true,
+  "uniform_statement_confirmed": true,
+  "p_interval": "[1,2]",
+  "frequency_range": "all real nonzero Omega",
+  "realization": "normalized regular pressure branch; singular homogeneous boundary problem",
+  "full_recomputation_passed": true,
+  "clean_outputs_before_run": true,
+  "core_files_byte_identical": 377,
+  "low_boxes": 70,
+  "direct_rectangles": 46185,
+  "high_boxes": 125,
+  "WKB_remainder_cells": 256000,
+  "independent_coverage_passed": true,
+  "generator_or_stability_claim": false,
+  "direct_WKB_endpoint_only_meetings": 75
+}

@@ -6,9 +6,9 @@
       "affiliation": "Universidad de Málaga"
     }
   ],
-  "title": "Absolute CSS zero geometry and dynamical realizations: reproducibility code and data",
-  "description": "Versioned programs, numerical input meshes, interval spectral evidence and original B1-B7 / extended B5 simulation data supporting research on weak compactons and zero-realization effects in an absolute Cooper-Shepard-Sodano Hamiltonian equation. Manuscript files and typeset papers are deliberately excluded. This is a software and data reproducibility deposit; the new B5 numerical runs were executed in a Linux container, not Picasso.",
-  "version": "1.0.0",
+  "title": "Absolute CSS compactons: reproducibility code, data and uniform imaginary-axis certificate",
+  "description": "Versioned source code, exact numerical meshes, interval evidence and reproducibility records for absolute Cooper-Shepard-Sodano compactons. Version 1.1.0 adds the self-contained uniform imaginary-axis verification supplement: the original producer, a recorded clean reproduction, independent exact-rational coverage and arithmetic auditors, execution logs and English instructions. The certificate covers all p in [1,2] and all nonzero real frequencies for the normalized regular pressure boundary problem. Its 70 low-frequency boxes, 46185 finite-frequency rectangles and 125 WKB certificates include 256000 remainder cells. The script repro/code/dcds_uniform_figure1.py draws the illustrative Figure 1 of the associated manuscript from floating-point evaluations of the same series; it is not part of the certificate. The 377 central files are identical to the original v1.0.0 certificate, archived as 10.5281/zenodo.23279032. This release does not assert semigroup generation or dynamical stability. Earlier B1-B7 and extended B5 simulation data remain available with their historical provenance. Manuscript PDFs, LaTeX sources and editorial documents are not included. No new spectral or PDE production run is performed by the release packaging.",
+  "version": "1.1.0",
   "access_right": "open",
   "license": "mit",
   "upload_type": "software",
@@ -17,10 +17,17 @@
     "reproducibility",
     "compactons",
     "nonlinear dispersion",
-    "weak solutions",
-    "spectral certificate",
+    "singular boundary problems",
+    "imaginary-axis exclusion",
+    "computer-assisted proof",
     "interval arithmetic",
-    "Hamiltonian PDE",
-    "numerical simulation"
+    "spectral certificate"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/FrancisRVillatoro/abs-css-reproducibility/tree/v1.1.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
   ]
 }

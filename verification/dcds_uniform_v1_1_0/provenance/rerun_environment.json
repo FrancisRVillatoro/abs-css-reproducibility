@@ -1,0 +1,33 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "sympy": "1.14.0",
+  "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+  "compiler_flags": [
+    "-std=c11",
+    "-O3",
+    "-fPIC",
+    "-shared",
+    "-frounding-math",
+    "-ffp-contract=off",
+    "-fno-fast-math"
+  ],
+  "workers": 3,
+  "stored_spectral_outputs_removed_before_final_rerun": true,
+  "source_hashes": {
+    "spectral_verify.py": "6579d95383b4cb2a133fa3def4b7aa9148d58a17f12839e0a347b78a1edf3ce5",
+    "mpfr_bounds.py": "8c643b48cdbf4474635b7bb0afe554d72deb1ae539c0d1621c5abd78079e757d",
+    "verify_original_symbolic.py": "f6e77f1326ddc0357a5f568e8fc9b6906024b0a897165cc0774a8a90068a5d28",
+    "run_spectral_full.py": "963e8ff98398f50ff9f38addc23315d59ceb07952d1af3b6914c67fee9e391f1",
+    "check_manifest.py": "81a20a19d68efe47deafe889b45938b120b3ead03a77178849f0ec79eb364d32",
+    "check_symbolic_and_points.py": "186157d932b434d88392dd92cb32ad3eccd1c2d9dbbbe4636b1baf91c0c8d981",
+    "generate_figures.py": "f9b0afc6453c8594a9f27e5bc76d4586d9943e23d658dd7065040e5b8e77338a",
+    "reproduce.py": "b4ab8ce4d427d73b1ad77ed513e66e6e401e5bb637d2e945cb75e805744fbc98",
+    "interval_core.c": "57b50f678501ba83c8070b780eb858a25b497e3735e1746f4330bd4546d84492",
+    "run_b5_extension.py": "35832408173bd85fd4ea888f86bc4a5c1f9dd2b9d4580cb253a20a978288949d",
+    "run_b5_rh_scaled.py": "bfd46942233ba0f669be1f66da1ff99c044fc0c377ec6a41c8905feabd13f382",
+    "postprocess_revision.py": "2d57d722b34614af934ed56eff5279db72cc3485d22546cee7750bcb4310010c"
+  },
+  "python_optimize": 0
+}

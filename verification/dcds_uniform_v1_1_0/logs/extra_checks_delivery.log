@@ -1,0 +1,28 @@
+{
+  "pass_audit": true,
+  "c_primitive_tests": {
+    "add": 10000,
+    "sub": 10000,
+    "mul": 10000,
+    "div": 10000
+  },
+  "valid_infinite_enclosures": 7117,
+  "rational_conversion_tests": 7319,
+  "mpfr_192_vs_768_endpoint_checks": 3000,
+  "mpfr_version": "4.2.2",
+  "elapsed_seconds": 1.3562300205230713,
+  "scope": "Independent primitive/environment audit; not the full spectral certificate"
+}
+compiler=14.2.0
+sizeof(double)=8 digits=53 radix=2 max_exponent=1024 IEC559=1 FLT_EVAL_METHOD=0
+MXCSR=0x1f80 FTZ=0 DAZ=0
+checked=23 failed=0
+PASS
+Liouville yxx coefficient residual: 0
+beta1 residual: 0
+beta0 residual: 0
+F1 factorization residual: 0
+Exact coefficient extraction n=1,...,12: all zero
+Code matching Y1 chain-rule residual: 0
+Code matching Y2 chain-rule residual: 0
+All additional checks passed.

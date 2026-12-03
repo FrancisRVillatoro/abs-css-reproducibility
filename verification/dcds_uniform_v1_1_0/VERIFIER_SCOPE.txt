@@ -1,0 +1,85 @@
+VERIFIER SCOPE AND IMPLEMENTATION QUALIFICATIONS
+28 November 2026
+
+This note records the scope and current implementation qualifications of the
+supplied verifier and auditors. These observations do not report a failed
+certificate box; they explain what has and has not been independently checked.
+
+1. Distinct parts of the proof
+The manuscript proves the recurrence, Taylor-tail estimates, low-frequency
+factorization, Liouville transformation and invariant-cone inequalities.
+The producer evaluates their finite interval enclosures. The separate coverage
+auditor parses exact rational mesh endpoints and exact binary64 endpoint values
+to check coverage and algebraic consequences of the recorded enclosures.
+Neither symbolic spot checks nor pointwise numerical agreement replaces these
+three parts.
+
+2. Arithmetic environment and rational conversion
+The code targets Linux x86-64 with LP64 and a compiler respecting directed
+binary64 rounding. Compilation disables contraction and fast-math and enables
+rounding-math. The MPFR wrapper uses the LP64 C ABI through ctypes.
+The rat() conversion uses CPython's correctly rounded Fraction-to-float
+candidate and exact Fraction comparison followed by at most one nextafter
+step. That step is valid for the documented candidate; it would not repair
+an arbitrarily inaccurate float conversion. A comment in the original wrapper
+describes the independence from conversion accuracy too broadly. The supplied
+code is retained unchanged, and the independent tests check the documented
+CPython behavior.
+
+3. Original primitive regression and the stronger independent audit
+The original prim_test() skips a bound comparison when that bound is nonfinite.
+That rule can also skip NaN or a wrong-sign infinity. The separate 40,000-case
+exact-rational primitive audit explicitly rejects NaN, reversed intervals,
+positive-infinite lower endpoints and negative-infinite upper endpoints.
+It tests valid overflow enclosures rather than silently discarding them.
+No failure of the original primitives was found in those recorded tests.
+
+4. Intermediate validation
+Interval constructors do not reject every nonfinite or reversed intermediate
+value. General max/min use can in principle mask NaN. Final checks exist for
+the direct and low-frequency outputs, and the certified WKB expressions use
+bounded inputs far from overflow; however, the producer should not be described
+as explicitly rejecting every possible nonfinite intermediate.
+The recorded independent audit checks finiteness and ordering of the finite
+fields it uses, positivity prerequisites, high-frequency pass flags, all
+remainder cells and exact coverage. This is validation of the certificate's
+specified inputs and outputs, not a general-purpose interval-library guarantee.
+
+5. Fresh-output provenance
+The producer's coverage-only routine does not independently recheck every
+high-frequency pass flag or every remainder subrow. high_one() checks its
+certificate flag during generation. The fresh-reproduction driver creates a
+new results directory, regenerates the intervals and then invokes the separate
+coverage auditor. Running the producer's coverage-only mode on arbitrary old
+JSON files is not a fresh high-frequency proof.
+
+6. MPFR comparisons
+The comparisons between directed MPFR endpoints at 192 and 768 bits use the
+same MPFR library. They test precision and implementation consistency and
+are not a second independent implementation of MPFR's algorithms.
+Primitive tests likewise do not prove the recurrence, Taylor tails or cone
+argument. The manuscript supplies those analytical justifications.
+
+7. Inspection of the fresh-reproduction summary
+The driver records the number of central files and how many match the supplied
+evidence byte for byte, but it does not automatically fail merely because
+those numbers differ. The documented reproduction has 377 central files and
+377 matches. A reader must inspect both counts, coverage:true and
+all_numerical_checks_passed:true. Different runtime/compiler versions can
+produce different bytes and require examination rather than an automatic
+assumption of mathematical failure.
+
+8. Rounded presentation of margins
+The printed bound b < 0.336132 alone gives a negative cone derivative, but not
+the stronger displayed cone margin -0.0086586. That stronger margin is verified
+from the unrounded stored data: the recorded maximum b is
+0.33613149258414393 and the recorded maximum cone right-hand side is
+-0.008658630975563908. The independent auditor verifies conservativeness and
+strict inequalities from the exact binary64 endpoint values.
+
+9. Mathematical scope
+The conclusion concerns the normalized regular pressure boundary problem
+for the full specified parameter and nonzero imaginary-frequency ranges.
+No semigroup generation, dynamical stability or PDE well-posedness is inferred
+from this certificate.
+

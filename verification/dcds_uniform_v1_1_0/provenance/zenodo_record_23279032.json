@@ -1,0 +1,131 @@
+{
+  "created": "2026-10-10T09:29:47.518283+00:00",
+  "modified": "2026-10-10T09:29:47.707409+00:00",
+  "id": 23279032,
+  "conceptrecid": "23279031",
+  "doi": "10.5281/zenodo.23279032",
+  "conceptdoi": "10.5281/zenodo.23279031",
+  "doi_url": "https://doi.org/10.5281/zenodo.23279032",
+  "metadata": {
+    "title": "Absolute CSS zero geometry and dynamical realizations: reproducibility code and data",
+    "doi": "10.5281/zenodo.23279032",
+    "publication_date": "2026-10-10",
+    "description": "Versioned programs, numerical input meshes, interval spectral evidence and original B1-B7 / extended B5 simulation data supporting research on weak compactons and zero-realization effects in an absolute Cooper-Shepard-Sodano Hamiltonian equation. Manuscript files and typeset papers are deliberately excluded. This is a software and data reproducibility deposit; the new B5 numerical runs were executed in a Linux container, not Picasso.",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Villatoro, Francisco R.",
+        "affiliation": "Universidad de M\u00e1laga",
+        "orcid": "0000-0003-4314-6213"
+      }
+    ],
+    "keywords": [
+      "reproducibility",
+      "compactons",
+      "nonlinear dispersion",
+      "weak solutions",
+      "spectral certificate",
+      "interval arithmetic",
+      "Hamiltonian PDE",
+      "numerical simulation"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/FrancisRVillatoro/abs-css-reproducibility/tree/v1.0.0",
+        "relation": "isSupplementTo",
+        "resource_type": "software",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0.0",
+    "language": "eng",
+    "custom": {
+      "code:codeRepository": "https://github.com/FrancisRVillatoro/abs-css-reproducibility"
+    },
+    "resource_type": {
+      "title": "Software",
+      "type": "software"
+    },
+    "license": {
+      "id": "mit-license"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "23279031"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Absolute CSS zero geometry and dynamical realizations: reproducibility code and data",
+  "links": {
+    "self": "https://zenodo.org/api/records/23279032",
+    "self_html": "https://zenodo.org/records/23279032",
+    "preview_html": "https://zenodo.org/records/23279032?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.23279032",
+    "self_doi": "https://doi.org/10.5281/zenodo.23279032",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23279032",
+    "reserve_doi": "https://zenodo.org/api/records/23279032/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/23279031",
+    "parent_html": "https://zenodo.org/records/23279031",
+    "parent_doi": "https://doi.org/10.5281/zenodo.23279031",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23279031",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23279032/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23279032/sequence/default",
+    "files": "https://zenodo.org/api/records/23279032/files",
+    "media_files": "https://zenodo.org/api/records/23279032/media-files",
+    "latest": "https://zenodo.org/api/records/23279032/versions/latest",
+    "latest_html": "https://zenodo.org/records/23279032/latest",
+    "versions": "https://zenodo.org/api/records/23279032/versions",
+    "draft": "https://zenodo.org/api/records/23279032/draft",
+    "access_links": "https://zenodo.org/api/records/23279032/access/links",
+    "access_grants": "https://zenodo.org/api/records/23279032/access/grants",
+    "access_users": "https://zenodo.org/api/records/23279032/access/users",
+    "access_request": "https://zenodo.org/api/records/23279032/access/request",
+    "access": "https://zenodo.org/api/records/23279032/access",
+    "communities": "https://zenodo.org/api/records/23279032/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/23279032/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/23279032/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/23279032/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/23279032/quota-increase",
+    "requests": "https://zenodo.org/api/records/23279032/requests"
+  },
+  "updated": "2026-10-10T09:29:47.707409+00:00",
+  "recid": "23279032",
+  "revision": 4,
+  "files": [
+    {
+      "id": "cc279d0e-3cef-4f10-95dc-1c1b3cd55c7b",
+      "key": "FrancisRVillatoro/abs-css-reproducibility-v1.0.0.zip",
+      "size": 17329841,
+      "checksum": "md5:f4410ef957bfca37b7745ec72aa1611e",
+      "links": {
+        "self": "https://zenodo.org/api/records/23279032/files/FrancisRVillatoro/abs-css-reproducibility-v1.0.0.zip/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1710745"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 7,
+    "unique_downloads": 7,
+    "views": 12,
+    "unique_views": 12,
+    "version_downloads": 7,
+    "version_unique_downloads": 7,
+    "version_unique_views": 12,
+    "version_views": 12
+  },
+  "state": "done",
+  "submitted": true
+}

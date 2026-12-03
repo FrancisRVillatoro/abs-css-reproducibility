@@ -1,0 +1,33 @@
+Absolute CSS v1.1.0: uniform imaginary-axis verification certificate
+
+This version adds the complete verification supplement for the uniform
+imaginary-axis exclusion theorem for the normalized regular pressure boundary
+problem, for every p in [1,2] and every nonzero real frequency.
+
+Added in verification/dcds_uniform_v1_1_0/:
+- Original executable verifier, exact meshes and source licence.
+- Recorded clean reproduction of 70 low-frequency boxes, 46,185 finite-frequency
+  rectangles and 125 WKB certificates with 256,000 remainder cells.
+- Independent exact-rational coverage, arithmetic, environment and symbolic auditors.
+- Execution records, English reproduction instructions and implementation qualifications.
+
+Added in repro/code/:
+- dcds_uniform_figure1.py, which draws the two panels of Figure 1 of the
+  manuscript from floating-point sums of the same series and checks them
+  against high-precision sums, the recorded regression values and the closed
+  form of G(p, 0). The figure is illustrative and is not part of the
+  certificate.
+
+All 377 central certificate files are identical to the original v1.0.0
+certificate. The package adds reproducibility evidence and audit infrastructure;
+it does not report a new production calculation or a new spectral parameter scan.
+The certificate establishes the stated boundary exclusion, not semigroup
+generation, dynamical stability or PDE well-posedness.
+
+The 412-file supplement is in the git source tree. Historical B1-B7 and B5
+programs/data remain unchanged. No manuscript PDF, LaTeX source, cover letter
+or editorial correspondence is included.
+
+Original certificate archive (v1.0.0 only):
+https://doi.org/10.5281/zenodo.23279032
+The new v1.1.0 version DOI is assigned by Zenodo after it archives this release.

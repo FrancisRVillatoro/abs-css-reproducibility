@@ -17,7 +17,14 @@ def main():
     for name in ('CITATION.cff','.zenodo.json','RELEASE.json','SOURCE_PROVENANCE.json','ORIGINAL_ARCHIVE_SHA256.json','EXECUTION_LEDGER.json'):
         if not (ROOT/name).is_file():raise RuntimeError('Required metadata missing: '+name)
     metadata=json.loads((ROOT/'.zenodo.json').read_text())
-    if metadata.get('upload_type')!='software' or metadata.get('version')!='1.0.0':raise RuntimeError('Unexpected Zenodo record metadata')
+    release=json.loads((ROOT/'RELEASE.json').read_text())
+    cff=(ROOT/'CITATION.cff').read_text()
+    version=metadata.get('version')
+    if metadata.get('upload_type')!='software' or version!='1.1.0':raise RuntimeError('Unexpected Zenodo record metadata')
+    if release.get('version')!=version or release.get('release_tag')!='v'+version:raise RuntimeError('Release version metadata mismatch')
+    if 'version: '+version not in cff.splitlines():raise RuntimeError('CITATION.cff version mismatch')
+    if release.get('title')!=metadata.get('title') or "title: '"+metadata['title']+"'" not in cff.splitlines():raise RuntimeError('Release title metadata mismatch')
+    if metadata.get('doi')=='10.5281/zenodo.23279032' or 'doi: 10.5281/zenodo.23279032' in cff.splitlines():raise RuntimeError('The v1.0.0 DOI must not identify v1.1.0')
     ledger=json.loads((ROOT/'EXECUTION_LEDGER.json').read_text())
     checked=0
     for rec in ledger['new_production_outputs']:

@@ -1,0 +1,5 @@
+compiler=14.2.0
+sizeof(double)=8 digits=53 radix=2 max_exponent=1024 IEC559=1 FLT_EVAL_METHOD=0
+MXCSR=0x1f80 FTZ=0 DAZ=0
+checked=23 failed=0
+PASS

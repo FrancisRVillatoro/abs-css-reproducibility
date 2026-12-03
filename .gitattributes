@@ -17,3 +17,5 @@ LICENSE text eol=lf
 evidence/** -text
 repro/inputs/** -text
 repro/results/** -text
+# Preserve every byte of the independently audited verification supplement.
+verification/dcds_uniform_v1_1_0/** -text

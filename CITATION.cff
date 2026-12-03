@@ -1,12 +1,13 @@
 cff-version: 1.2.0
 message: >-
-  Please cite this software/data release using its Zenodo DOI after the
-  first public deposit. The archived v1.0.0 release is identified by its Zenodo DOI.
-title: 'Absolute CSS zero geometry and dynamical realizations: reproducibility code and data'
+  Please cite the Zenodo version DOI assigned to v1.1.0 after archival.
+  This source snapshot does not assign or reuse a DOI for the new version.
+title: 'Absolute CSS compactons: reproducibility code, data and uniform imaginary-axis certificate'
 type: software
-version: 1.0.0
-doi: 10.5281/zenodo.23279032
-date-released: 2026-10-10
+version: 1.1.0
+date-released: 2026-12-03
+url: https://github.com/FrancisRVillatoro/abs-css-reproducibility/releases/tag/v1.1.0
+repository-code: https://github.com/FrancisRVillatoro/abs-css-reproducibility
 authors:
   - family-names: Villatoro
     given-names: Francisco R.
@@ -14,11 +15,10 @@ authors:
     orcid: https://orcid.org/0000-0003-4314-6213
 keywords:
   - compactons
-  - degenerate nonlinear dispersion
-  - weak solutions
+  - singular boundary problems
+  - imaginary-axis exclusion
   - Cooper-Shepard-Sodano equation
   - computer-assisted proof
   - interval arithmetic
-  - Hamiltonian regularizations
   - reproducibility
 license: MIT
